@@ -16,6 +16,6 @@
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack: Python, PyTorch, TensorFlow, Scikit-learn, LangChain, Gemini, TypeScript, React, Next.js, FastAPI and more"/>
 
-<a href="https://nnooka.netlify.app/"><img src="assets/c-portfolio.svg" width="33.33%" alt="Portfolio: nnooka.netlify.app"/></a><a href="https://www.linkedin.com/in/nikshith-nooka/"><img src="assets/c-linkedin.svg" width="33.33%" alt="LinkedIn: in/nikshith-nooka"/></a><a href="mailto:nikshithnooka@gmail.com"><img src="assets/c-email.svg" width="33.33%" alt="Email: nikshithnooka@gmail.com"/></a>
+<a href="https://nikshith.cv/"><img src="assets/c-portfolio.svg" width="33.33%" alt="Portfolio: nikshith.cv"/></a><a href="https://www.linkedin.com/in/nikshith-nooka/"><img src="assets/c-linkedin.svg" width="33.33%" alt="LinkedIn: in/nikshith-nooka"/></a><a href="mailto:nikshithnooka@gmail.com"><img src="assets/c-email.svg" width="33.33%" alt="Email: nikshithnooka@gmail.com"/></a>
 
 </div>
