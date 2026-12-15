@@ -2,7 +2,7 @@
 
 <a href="https://www.nikshithnooka.page/"><img src="assets/hero.svg" width="100%" alt="Nikshith Nooka. Building reliable AI for healthcare, public services and cities. Open to internships and research."/></a>
 
-<img src="assets/stats.svg" width="100%" alt="8 hackathon wins · CGPA 9.49 · 20K+ student community · 200+ students taught"/>
+<img src="assets/stats.svg" width="100%" alt="8 hackathon wins · CGPA 9.46 · 20K+ student community · 200+ students taught"/>
 
 <a href="https://github.com/nikshith-nooka/GovMed-AI"><img src="assets/p-govbench.svg" width="50%" alt="GovBench-Clinical: a benchmark and clinician workbench for governed multi-agent clinical AI"/></a><a href="https://github.com/nikshith-nooka/GovReason-Rag"><img src="assets/p-govreason.svg" width="50%" alt="GovReasonRAG: evidence-contracted RAG for Indian welfare schemes"/></a>
 <a href="https://github.com/nikshith-nooka/GeoSick-AI"><img src="assets/p-geosick.svg" width="50%" alt="GeoSick AI: environmental health guidance that runs fully in the browser"/></a><a href="https://github.com/nikshith-nooka/Marga-Netra-AI"><img src="assets/p-marganetra.svg" width="50%" alt="MargaNetra: traffic decision support with graph neural networks"/></a>

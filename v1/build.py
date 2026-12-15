@@ -107,7 +107,7 @@ def hero():
 def stats():
     tiles = [
         ("HACKATHON WINS", "8", "national + international", GOLD),
-        ("CGPA", "9.49", "B.Tech CSE (AI & ML) · 2027", VIOLET),
+        ("CGPA", "9.46", "B.Tech CSE (AI & ML) · 2027", VIOLET),
         ("COMMUNITY", "20K+", "students at The Student Spot", ORANGE),
         ("TAUGHT", "200+", "students in AI & Cloud workshops", CYAN),
     ]
@@ -144,7 +144,7 @@ def stats():
                   f'fill="none" stroke="{c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
                   f'<circle class="tw" cx="{dx + 56}" cy="{dy + 2}" r="4" fill="{c}"/>')
         body += f'<g class="up" style="animation-delay:{i * .12:.2f}s">{g}</g>'
-    svg("stats.svg", 1200, 196, body, css, "", "8 hackathon wins. CGPA 9.49. 20K+ student community. 200+ students taught.")
+    svg("stats.svg", 1200, 196, body, css, "", "8 hackathon wins. CGPA 9.46. 20K+ student community. 200+ students taught.")
 
 
 # ───────────────────────────── projects ─────────────────────────────
