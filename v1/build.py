@@ -390,7 +390,7 @@ def experience():
 
 # ───────────────────────────── contact buttons ─────────────────────────────
 def contact():
-    for slug, label, value, c in (("portfolio", "PORTFOLIO", "nikshithnooka.page", GOLD),
+    for slug, label, value, c in (("portfolio", "PORTFOLIO", "nikshith.cv", GOLD),
                                   ("linkedin", "LINKEDIN", "in/nikshith-nooka", VIOLET),
                                   ("email", "EMAIL", "nikshithnooka@gmail.com", ORANGE)):
         defs = f'<radialGradient id="h" cx="1" cy="0" r="1"><stop offset="0" stop-color="{c}" stop-opacity=".28"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></radialGradient>'

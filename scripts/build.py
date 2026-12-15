@@ -375,7 +375,7 @@ def experience():
 
 # ───────────────────────────── contact buttons ─────────────────────────────
 def contact():
-    for slug, label, value, fill, shadow, textc in (("portfolio", "PORTFOLIO", "nnooka.netlify.app", LIME, BLUE, INK),
+    for slug, label, value, fill, shadow, textc in (("portfolio", "PORTFOLIO", "nikshith.cv", LIME, BLUE, INK),
                                                     ("linkedin", "LINKEDIN", "in/nikshith-nooka", BLUE, LIME, "#fff"),
                                                     ("email", "EMAIL", "nikshithnooka@gmail.com", ORANGE, PAPER, INK)):
         body = (tile(8, 8, 378, 82, fill, shadow, 41)

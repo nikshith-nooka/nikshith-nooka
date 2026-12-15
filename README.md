@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nnooka.netlify.app/"><img src="assets/hero.svg" width="100%" alt="Nikshith Nooka, AI/ML engineer in Hyderabad. Building reliable AI for healthcare, public services and cities. Open to internships and research."/></a>
+<a href="https://nikshith.cv/"><img src="assets/hero.svg" width="100%" alt="Nikshith Nooka, AI/ML engineer in Hyderabad. Building reliable AI for healthcare, public services and cities. Open to internships and research."/></a>
 
 <img src="assets/band.svg" width="100%" alt="8x hackathon winner · Google Campus Ambassador · CGPA 9.46 · 20K+ student community · AI Developer Intern at MondeeTech"/>
 
