@@ -10,6 +10,8 @@
 <a href="https://github.com/nikshith-nooka/GeoSick--AI"><img src="assets/p-geosick.svg" width="50%" alt="GeoSick AI: environmental health guidance that runs fully in the browser"/></a><a href="https://github.com/nikshith-nooka/Marga-Netra-AI"><img src="assets/p-marganetra.svg" width="50%" alt="MargaNetra: traffic dashboard with short-term speed forecasts"/></a>
 <a href="https://github.com/nikshith-nooka/PetGuide-AI"><img src="assets/p-petguide.svg" width="50%" alt="PetGuide AI: pet health triage that runs on your device"/></a><a href="https://github.com/nikshith-nooka/GeoTrace-AI"><img src="assets/p-geotrace.svg" width="50%" alt="GeoTrace AI: live air quality on a 3D globe"/></a>
 
+<b>Civic tools:</b> <a href="https://rti.nikshith.cv">RTI Saathi</a> (write and track a Right to Information application) · <a href="https://medprice.nikshith.cv">MedPrice</a> (find the Jan Aushadhi generic for your medicine strip) · <a href="https://civic.nikshith.cv">Civic Stack</a> (the homepage for both) · <a href="https://github.com/nikshith-nooka/mp-tracker">MP Tracker</a> (being built)
+
 <b>Try them live:</b> <a href="https://geosick.nikshith.cv">GeoSick</a> · <a href="https://marganetra.nikshith.cv">MargaNetra</a> · <a href="https://petguide.nikshith.cv">PetGuide</a> · <a href="https://geotrace.nikshith.cv">GeoTrace</a> · <a href="https://fashion.nikshith.cv">Fashion Fusion</a> · <a href="https://plastivize.nikshith.cv">Plastivize</a> · <a href="https://mindbalance.nikshith.cv">MindBalance</a> · <a href="https://smartsnack.nikshith.cv">Smart Snack</a>
 
 <img src="assets/wins.svg" width="100%" alt="Hackathon record: 8 wins, including 1st place at Paranox 2.0 and 3rd place at HACK-A-THON 1.0"/>
