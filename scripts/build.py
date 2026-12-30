@@ -225,6 +225,21 @@ def m_orbit(c):
     return out, ".rg{animation:sp linear infinite}"
 
 
+def m_news(c):
+    out = ""
+    for i, n in enumerate([5, 3, 2]):
+        y = 34 + i * 46
+        out += (f'<rect x="352" y="{y}" width="208" height="36" rx="9" fill="{CARD2}" stroke="{INK}" stroke-width="1.5"/>'
+                f'<circle class="nb n{i}" cx="374" cy="{y + 18}" r="11" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
+                f'<text x="374" y="{y + 22}" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#fff">{n}</text>'
+                f'<rect x="394" y="{y + 10}" width="{150 - i * 22}" height="6" rx="3" fill="{INK}"/>'
+                f'<rect x="394" y="{y + 21}" width="{96 + i * 14}" height="5" rx="2.5" fill="{LINE}"/>')
+    css = (".nb{transform-box:fill-box;transform-origin:center;animation:nb 3.6s ease-in-out infinite}"
+           "@keyframes nb{0%,70%,100%{transform:scale(1)}82%{transform:scale(1.22)}}"
+           + "".join(f".n{i}{{animation-delay:{i * .6:.1f}s}}" for i in range(3)))
+    return out, css
+
+
 PROJECTS = [
     ("govbench", "GovBench-Clinical", "CLINICAL AI · EVALUATION", None,
      ["A benchmark and clinician workbench that measures what each", "safety layer in a multi-agent clinical AI pipeline changes."],
@@ -244,6 +259,9 @@ PROJECTS = [
     ("geotrace", "GeoTrace AI", "3D · ATMOSPHERIC DATA", None,
      ["Live air quality and a 24-hour forecast explored on an", "interactive 3D globe, from open data."],
      ["TypeScript", "WebGL", "Vite", "Transformers.js"], ORANGE, m_orbit),
+    ("news", "News Intelligence", "OPEN DATA · NEWS", None,
+     ["Live headlines from 961 publisher feeds in 14 languages,", "grouped into stories and rebuilt every 20 minutes."],
+     ["Python", "scikit-learn", "React", "GitHub Actions"], "#e11d48", m_news),
 ]
 
 
